@@ -37,5 +37,8 @@ int main()
 
     hasilBMI = Hitung_bmi(berat, tinggi);
 
+    cout << "BMI Anda : " << hasilBMI << endl;
+    cout << "Status   : " << Status_bmi(hasilBMI) << endl;
+
 }
 
