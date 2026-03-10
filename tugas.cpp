@@ -25,3 +25,14 @@ string Status_bmi(float bmi) {
     else
         return "Obesitas";
 }
+
+int main() 
+{ 
+    float hasilBMI;
+
+    Input();
+
+    cout << endl;
+    cout << "--- Hasil ---" << endl;
+
+}
