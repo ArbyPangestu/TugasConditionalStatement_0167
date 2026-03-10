@@ -35,4 +35,7 @@ int main()
     cout << endl;
     cout << "--- Hasil ---" << endl;
 
+    hasilBMI = Hitung_bmi(berat, tinggi);
+
 }
+
