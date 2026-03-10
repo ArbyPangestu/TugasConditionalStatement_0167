@@ -10,3 +10,7 @@ void Input() {
     cout << "Masukkan tinggi badan (meter): ";
     cin >> tinggi;
 }
+
+float Hitung_bmi(float b, float t) {
+    return b / (t * t);
+}
